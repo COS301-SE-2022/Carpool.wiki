@@ -1,0 +1,1 @@
+Wiki for the project architecture structure.
