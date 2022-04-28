@@ -8,4 +8,5 @@ Wiki containing discussion points and minutes of each meeting.
 1. Architecture Structure
 2. App Screens
 3. App Features
-4. Next Steps
+4. Project Management Setup
+5. Next Steps
