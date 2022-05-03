@@ -1,8 +1,8 @@
 _insert description_
 # Table of Contents
-1. [[#Elements]]
+1. [Elements](#Elements)
 	1. [[#Fonts]]
-	2. [[#Color Pallet]]
+	2. [Color Pallet](#Color-Pallet)
 	3. [[#Icons]]
 2. [[#Taskflows]]
 	1. [[#Login Register]]
