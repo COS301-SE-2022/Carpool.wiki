@@ -1,0 +1,1 @@
+This wiki lists all the technologies used in the project, along with short explanations and links to the respective documentations.
