@@ -1,12 +1,15 @@
 # Introduction
 ## Introduction
 _Explain the vision and objectives. State the business need for the application and summarise the scope of the project._  
+
 Carpool is a mobile application that helps students find affordable transport to and from campus or longer trips such as returning home for semester break. Carpool provides students with a central location whereby they can post, find, and join safe car trips. This application allows students with vehicles to save on petrol costs as well as provide affordable transportation to students who do not have vehicles. Students can travel to their desired location while sharing the car and expenditures.
 ## Class Diagram
 _Illustrate the software solution using a valid and correctly formatted UML class diagram. Ensure correct use of association, aggregation, composition and related concepts such as multiplicity._  
+
 <img src="https://drive.google.com/uc?export=view&id=1bpe2KQaYXlI_vHWms2XjRC2AhfdTG9ka">
 ## User Characteristics
 _List all intended users and explain for what purpose each of them would use the system._  
+
 Students will be the only users of the application and will be verified through their university email. Students can be broken up into two categories:
 
 **Drivers:**
