@@ -6,7 +6,8 @@ Carpool is a mobile application that helps students find affordable transport to
 ## Class Diagram
 _Illustrate the software solution using a valid and correctly formatted UML class diagram. Ensure correct use of association, aggregation, composition and related concepts such as multiplicity._  
 
-<img src="https://drive.google.com/uc?export=view&id=1bpe2KQaYXlI_vHWms2XjRC2AhfdTG9ka">
+<img src="https://drive.google.com/uc?export=view&id=1bpe2KQaYXlI_vHWms2XjRC2AhfdTG9ka">  
+
 ## User Characteristics
 _List all intended users and explain for what purpose each of them would use the system._  
 
