@@ -43,9 +43,9 @@ Once the APK has been downloaded, extract it and install the application on your
 In order to participate in the development of the project, one can download the source code from the GitHub repository. If one then makes changes to the code, such as, modifying existing features, removing features, or adding new functionality, then one should email the team leader Benjamin about the new development, as well as send him the code. We as a team will then discuss these modifications, and decide if it is suitable enough to be added to the repository. Benjamin’s email can be taken from the README, or the cover page of any of the documentation found on the README.
 
 # Award Motivation
-<div><a href="https://drive.google.com/file/d/1Urx6JFjtyHpYNjYLHvAtD7fKxQMg8EB8/view?usp=sharing">📝 User Expierence</a></div>
-<div><a href="https://drive.google.com/file/d/1UrAnP-LlkfUFDoJuyX0HY7ooMuGeSq88/view?usp=sharing">📝 Fit for purpose</a></div>
-<div><a href="https://drive.google.com/file/d/10vLudJuCEjTIOc-Y64HBErKkccoEbQKg/view?usp=sharing">📝 Agile Process Adoption</a></div>
+<div><a href="https://drive.google.com/file/d/1UrAnP-LlkfUFDoJuyX0HY7ooMuGeSq88/view?usp=sharing">📝 User Expierence</a></div>
+<div><a href="https://drive.google.com/file/d/1031RgTQwZZXgyF9uZ7A9qRxGeBdPqU80/view?usp=sharing">📝 Fit for purpose</a></div>
+<div><a href="https://drive.google.com/file/d/1Urx6JFjtyHpYNjYLHvAtD7fKxQMg8EB8/view?usp=sharing">📝 Agile Process Adoption</a></div>
 
 
 
