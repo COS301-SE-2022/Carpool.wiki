@@ -1,9 +1,4 @@
 Welcome to the Carpool wiki!
-# Project Demos
-1. [Demo 1](https://github.com/COS301-SE-2022/Carpool/wiki/Demo-1)
-2. [Demo 2](https://github.com/COS301-SE-2022/Carpool/wiki/Demo-2)
-3. [Demo 3](https://github.com/COS301-SE-2022/Carpool/wiki/Demo-3)
-4. [Demo 4](https://github.com/COS301-SE-2022/Carpool/wiki/Demo-4)
 # Requirements Specification
  [Requirements Specification](https://drive.google.com/file/d/13NRuYgyNQXT4404feg_0ihbTP1nUzH4M/view?usp=sharing)
  
